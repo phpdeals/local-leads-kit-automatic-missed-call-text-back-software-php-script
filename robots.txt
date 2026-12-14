@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phpdeals.github.io/local-leads-kit-automatic-missed-call-text-back-software-php-script/sitemap.xml
